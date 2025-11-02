@@ -193,14 +193,14 @@ export default function Home() {
         }}
       />
 
-      <div className="container mx-auto md:px-6 md:py-8 mt-6 text-center">
-        <p>
+      <div className="container mx-auto md:px-6 md:py-16 mt-6 text-center text-medium text-gray-800">
+        <p className="mb-4">
           Your website is your digital storefront. If it looks outdated or isn’t
           user friendly, visitors will leave, which means lost sales and missed
           opportunities. At Cube InfoTech, we solve this problem by designing
           stunning websites that grab attention and drive results.
         </p>
-        <p>
+        <p className="mb-4">
           Our expert team focuses on three things: aesthetics, usability, and
           performance. We craft eye-catching designs that make a strong first
           impression. Furthermore, we offer seamless navigation so users stay
@@ -212,12 +212,20 @@ export default function Home() {
           transform your online presence? Let’s build a website that converts!
         </p>
       </div>
-      <ServicesSection serviceslist={serviceslist} />
+      <ServicesSection serviceslist={serviceslist}  />
 
-      <section className="py-16 px-6 bg-white">
+      <section className="py-16 px-6 bg-white ">
+
+        <div>
+          <h1 className="text-center">
+          What Exactly is a <span className="text-[#1E329E]">Website Designing?</span>
+          </h1>
+          </div>
+
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
-          <div>
+          <div className="order-2 md:order-1">
+
             <p className="text-gray-700 mb-6">
               We're not just an ecommerce website development company in
               Toronto, however, we provide complete A to Z e-commerce solution:
@@ -240,7 +248,7 @@ export default function Home() {
           </div>
 
           {/* Right Image Area */}
-          <div className="relative w-full">
+          <div className="relative w-full order-1 md:order-2">
             <Image
               src={MainPhoneImage}
               alt="Main"
@@ -344,7 +352,7 @@ export default function Home() {
         </h3>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
-          <div>
+          <div className="order-2 md:order-1 w-[90%] mx-auto">
             <ul className="list-disc pl-6 text-[#1D1D1F] text-base leading-relaxed space-y-2 marker:text-[#1D1D1F]">
               <li> We design intuitive interfaces that simplify navigation.</li>
               <li>Every element improves usability and interaction.</li>
@@ -365,7 +373,7 @@ export default function Home() {
           </div>
 
           {/* Right Image Area */}
-          <div className="relative w-full">
+          <div className="relative w-full order-1 md:order-2">
             <Image
               src={MainPhoneImage2}
               alt="Main"

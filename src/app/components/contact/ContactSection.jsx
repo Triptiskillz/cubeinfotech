@@ -113,9 +113,9 @@ export default function ContactSection() {
         We’ll Outline the Solution Based on Details You Share
       </h2>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 bg-white rounded-3xl shadow-lg ">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-12 bg-white rounded-3xl shadow-lg  contact-background">
         {/* Left Form */}
-        <div className=" p-8 md:p-10 ">
+        <div className=" p-8 md:p-10 order-2  sm:order-1">
           <h3 className="text-xl font-semibold mb-6 text-gray-700">
             Help us Understand Your Requirement
           </h3>
@@ -214,7 +214,7 @@ export default function ContactSection() {
         </div>
 
         {/* Right Info Boxes */}
-        <div className="rounded-3xl p-6 md:p-8 grid grid-cols-1 self-center sm:grid-cols-2 gap-6">
+        <div className="rounded-3xl p-6 order-1 sm:order-2 md:p-8 grid grid-cols-1 self-center sm:grid-cols-2 gap-6 ">
           <InfoBox
             icon={<FaPhoneAlt size={24} className="text-white" />}
             title="CALL"
@@ -236,7 +236,7 @@ export default function ContactSection() {
             iconColor="text-red-600"
           />
           <InfoBox
-            icon={<FaEnvelope size={24} className="text-white" />}
+            icon={<FaEnvelope size={24} className="text-white " />}
             title="EMAIL"
             detail="info@cubeinfotech.com"
             bg="bg-[#FE8B75] text-white"

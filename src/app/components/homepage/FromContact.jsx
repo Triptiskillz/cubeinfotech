@@ -4,7 +4,7 @@ import sideImage from "../../images/contact-side.png"; // Your image path
 export default function FromContact() {
   return (
     <div>
-      <div className="py-10 px-6 bg-green-500 relative">
+      <div className="py-10 px-6 bg-green-500 relative h-[100vh] md:h-[65vh] lg:h-[42vh] xl:h-[70vh] md:max-w-[100%] lg:max-w-[90%] mx-auto">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
           {/* Form Section */}
           <div className="w-full md:w-2/2">
@@ -12,7 +12,7 @@ export default function FromContact() {
               To get information, latest news, and other interesting offers
               about
             </h3>
-            <form className="p-8 space-y-6">
+            <form className="md:p-8 space-y-6">
               {/* Name and Email */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <input
@@ -59,7 +59,7 @@ export default function FromContact() {
             </form>
           </div>
           {/* Image Section */}
-          <div className="w-full md:w-1/2 flex  mt-[110px]justify-center">
+          <div className="w-4/8 md:w-full flex md:mt-[110px] justify-center cube">
             <Image
               src={sideImage}
               alt="Contact Us"

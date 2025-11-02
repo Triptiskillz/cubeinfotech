@@ -34,8 +34,8 @@ export default function Navbar() {
 
   // 👉 Public Navbar (your existing code)
   return (
-    <nav className="bg-[var(--Primary-Color-Background)] sticky top-0 z-50 h-17">
-      <div className="flex justify-between items-center px-4 py-3">
+    <nav className="bg-[var(--Primary-Color-Background)] sticky top-0 z-50 h-20">
+      <div className="flex justify-between items-center px-4 py-4">
         <Link href='/' className="flex h-auto overflow-hidden">
           <Image
             src={companylog}
@@ -58,19 +58,19 @@ export default function Navbar() {
         <div className={`md:static top-16 left-0 w-full md:w-auto bg-white md:bg-transparent ${isOpen ? 'block' : 'hidden'} md:flex md:items-center md:gap-6`}>
           <div className="flex flex-col md:flex-row md:items-center px-4 py-4 md:p-0 w-[100px] md:w-auto">
             <div className="flex flex-col md:flex-row md:items-center md:gap-6 w-full">
-              <Link href="/" className="relative group navbar_text_size text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
+              <Link href="/" className="relative group navbar-menu-underline navbar_text_size font-semibold text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
                 Home
               </Link>
-              <Link href="/about" className="relative group navbar_text_size text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
+              <Link href="/about" className="relative group navbar-menu-underline navbar_text_size font-semibold text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
                 About Us
               </Link>
-              <Link href="/services" className="relative group navbar_text_size text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
+              <Link href="/services" className="relative group navbar-menu-underline navbar_text_size font-semibold text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
                 Our Services
               </Link>
-              <Link href="/portfolio" className="relative group navbar_text_size text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
+              <Link href="/portfolio" className="relative group navbar-menu-underline navbar_text_size font-semibold text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
                 Portfolio
               </Link>
-              <Link href="/blog" className="relative group navbar_text_size text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
+              <Link href="/blog" className="relative group navbar-menu-underline navbar_text_size font-semibold text-[var(--Tertiary-Color)] hover:text-[var(--Primary-Color)] py-1">
                 Blog
               </Link>
             </div>

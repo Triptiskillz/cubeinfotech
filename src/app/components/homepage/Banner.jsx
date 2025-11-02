@@ -5,22 +5,22 @@ import SecondaryButton from "../comman/SecondaryButton";
 
 export default function Banner({bannerBg, title, subtitle, showbutton,primaryShowbutton, secondaryShowbutton}) {
   return (
-    <div className="relative w-full h-[400px] md:h-[400px] overflow-hidden">
+    <div className="banner relative w-full h-[700px] md:h-[700px] overflow-hidden">
       {/* Background Image */}
-      <Image
+      {/* <Image
         src={bannerBg}
         alt="Banner Background"
         fill
         className="object-cover  h-[400px] md:h-[900px] z-0"
         priority
-      />
+      /> */}
 
       {/* Dark Overlay */}
       <div className="absolute inset-0 bg-opacity-50 z-10"></div>
 
       {/* Content */}
       <div
-        className="absolute bottom-6  left-6 md:left-16 z-20 text-white flex flex-col 
+        className="absolute bottom-30 left-6 text-center md:left-16  z-20 text-white flex flex-col 
       gap-4 max-w-xl md:text-left"
       >
         <h1>
@@ -32,7 +32,7 @@ export default function Banner({bannerBg, title, subtitle, showbutton,primarySho
         {subtitle}
         </p>
   {showbutton && (
-  <div className="flex flex-wrap gap-4">
+  <div className="flex flex-wrap justify-center gap-5 sm:justify-start">
     {primaryShowbutton?.status && (
       <div className="col">
         <PrimaryButton 

@@ -9,7 +9,7 @@ export default function BrandPartnerSection() {
       <div className="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
         {/* Left: Text Section */}
         <div>
-          <h2 className="text-3xl md:text-4xl font-bold text-[#1D1D1F] mb-6">
+          <h2 className="text-3xl  text-center md:text-left md:text-4xl font-bold text-[#1D1D1F] mb-6">
             Cube InfoTech is Partnered with <br className="hidden md:block" />
             Leading Brands
           </h2>
@@ -18,7 +18,7 @@ export default function BrandPartnerSection() {
           </p>
           <p className="text-[#1D1D1F] text-base leading-relaxed mb-4">
             Also, we’re up to date of what’s going on in the market as well as what’s about to come up as an update or upgrade.
-          </p>
+           </p>
           <p className="text-[#1D1D1F] text-base leading-relaxed">
             With an understanding of what mistakes business owners are likely to make, you’ll find us all ready there with a solution.
           </p>

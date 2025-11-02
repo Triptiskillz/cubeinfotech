@@ -29,7 +29,7 @@ export default function PrimaryFooter() {
   }
   return (
     <>
-      <footer className="w-full bg-[var(--Primary-Color-Background)] text-[var(--Tertiary-Color)] px-6 py-12">
+      <footer className="w-full bg-[var(--Primary-Color-Background)] text-[var(--Tertiary-Color)] px-6 py-12 my-20">
         {/* Top Section */}
         <div className="container mx-auto">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-white/20 pb-8 gap-8">

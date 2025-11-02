@@ -323,9 +323,9 @@ export default function Home() {
         card_bg='card-gradient-bg'
       />
       <section className="py-16 px-6 bg-[#E8F7FF]">
-        <h3 className="text-center mb-6">
+        <h2 className="text-center mb-6">
           The Difference You Must Know Between Web Design & Web Development
-        </h3>
+        </h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div>

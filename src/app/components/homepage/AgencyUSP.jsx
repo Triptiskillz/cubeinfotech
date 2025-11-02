@@ -20,16 +20,16 @@ export default function USPSection() {
   ];
 
   return (
-    <div className="bg-white py-12 px-4">
+    <div className="bg-white py-12 px-4 w-7/8 m-auto">
       {/* Heading */}
       <div className="flex flex-col items-center text-center mb-12">
-        <h2 className="text-4xl font-bold text-gray-800 max-w-3xl">
+        <h2 className="text-lg font-semibold text-gray-800 max-w-5xl">
           Why We Are The Leading Website Design Agency in Toronto
         </h2>
       </div>
 
       {/* 3-part horizontal layout */}
-      <div className="flex flex-col md:flex-row justify-center items-start gap-8">
+      <div className="flex flex-col md:flex-row justify-center items-center ">
 
         {/* Left Column */}
         <div className="flex flex-col gap-6 w-full md:w-1/3">
@@ -40,14 +40,14 @@ export default function USPSection() {
               
               {/* Text block aligned to the right */}
               <div className="mt-2" style={{ textAlign: "right" }}>
-                <div className="font-semibold text-lg  text-right text-gray-900">{usp.title}</div>
-                <div className="text-sm text-gray-600 text-right">{usp.description}</div>
+                <div className="font-semibold text-xl  text-right text-gray-900">{usp.title}</div>
+                <div className="text-sm text-gray-600 text-right ">{usp.description}</div>
               </div>
               <Image
                 src={usp.image}
                 alt={usp.title}
-                width={50}
-                height={50}
+                width={80}
+                height={130}
                 // className="flex-shrink-0"
               />
             </div>
@@ -67,15 +67,15 @@ export default function USPSection() {
               <Image
                 src={usp.image}
                 alt={usp.title}
-                width={50}
-                height={50}
+                width={80}
+                height={130}
                 // className="flex-shrink-0"
               />
               
               {/* Text block aligned to the left */}
               <div className="">
-                <div className="font-semibold text-lg text-gray-900">{usp.title}</div>
-                <div className="text-sm text-gray-600">{usp.description}</div>
+                <div className="font-semibold text-xl text-gray-900">{usp.title}</div>
+                <div className="text-sm text-gray-600 ">{usp.description}</div>
               </div>
             </div>
           ))}

@@ -22,24 +22,24 @@ export default function WhyChooseUs() {
   ];
 
   return (
-    <section className="bg-[#D6F9D9] py-12 px-4 sm:px-8 md:px-16 mb-10">
+    <section className="bg-[#D6F9D9] py-12 px-2 sm:px-8 md:px-16 mb-10">
       <div className="text-center mb-10">
         <h2>
           Why We are The Leading Website Design Agency in Toronto
         </h2>
       </div>
 
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
         {services.map((service, index) => {
           const addMargin = [1, 3, 6, 8].includes(index) ? "lg:mt-6" : "";
 
           return (
             <div
               key={index}
-              className={`bg-white w-50 h-50 flex flex-col items-center justify-center 
+              className={`bg-white w-43 h-35  lg:w-40 lg:h-40 xl:w-50 xl:h-50 flex flex-col items-center justify-center 
                 text-center p-4 shadow-md transition duration-300 hover:shadow-lg rounded-tl-3xl rounded-br-3xl ${addMargin}`}
             >
-              <div className="w-15 h-15 mb-4 relative">
+              <div className="w-15 h-15  mb-4 relative">
                 <Image
                   src={service.icon}
                   alt={service.title}
@@ -47,9 +47,10 @@ export default function WhyChooseUs() {
                   className="object-contain"
                 />
               </div>
-              <p className="text-[#292D32] font-medium text-sm">
+              <p className="text-[#292D32]  text-[8px] sm:text-[8px] md:text-[16px] md:font-medium about-service-title">
                 {service.title}
               </p>
+
             </div>
           );
         })}

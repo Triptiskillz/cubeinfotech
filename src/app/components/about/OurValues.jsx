@@ -3,7 +3,7 @@ import imageBanner from "../../images/about/image 38.png";
 
 export default function ValuesSection() {
   return (
-    <section className="py-12 px-6 lg:px-20 grid grid-cols-1 lg:grid-cols-2 gap-10 relative">
+    <section className="py-12 px-6 lg:px-14 grid grid-cols-1 lg:grid-cols-2 gap-10 relative">
       {/* Left Side */}
       <div>
         <h2 className="text-2xl font-bold mb-4">Our Values</h2>
@@ -38,7 +38,7 @@ export default function ValuesSection() {
         {/* Left Column */}
         <div className="flex flex-col gap-6 w-full self-center">
           {/* The Team */}
-          <div className="w-full max-w-sm p-4 bg-white border border-blue-300 rounded-xl shadow self-center">
+          <div className="w-full max-w-sm p-4 bg-white border border-blue-100 rounded-xl shadow self-center">
             <h4 className="text-lg font-semibold mb-2">The Team</h4>
             <p className="text-gray-700">
               We are a team of creative thinkers, committed to bringing out new ideas and innovative technology which are

@@ -33,7 +33,7 @@ export default function ProcessSection() {
   ];
 
   return (
-    <div className="bg-green-50 py-12 px-4">
+    <div className="bg-orange-100 py-12 px-4">
       <div className="max-w-6xl mx-auto text-center">
         <h1 className="text-4xl font-bold text-gray-800 mb-4">
           Simple Process to Design Extraordinary websites
@@ -70,10 +70,10 @@ export default function ProcessSection() {
                 </div>
               </div>
 
-              <h5 className="text-xl font-semibold text-gray-800 mb-2">
+              <h5 className="text-4xl w-[80%] font-extrabold text-shadow-black mb-3">
                 {section.title}
               </h5>
-              <p>{section.description}</p>
+              <p className="text-[12px] font-thin">{section.description}</p>
             </div>
           ))}
         </div>

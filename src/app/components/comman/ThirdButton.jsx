@@ -5,9 +5,9 @@ export default function ThirdButton({ title, loading = false, disabled = false }
     <button
       type="submit"
       disabled={disabled || loading}
-      className={`w-full bg-[var(--Secondary-Color)] 
+      className={`w-full bg-[var(--Five-Color)] 
                   ${!disabled && !loading ? 'hover:bg-[var(--Fourth-Color)] hover:text-[var(--Secondary-Color)]' : ''} 
-                  border border-[var(--Secondary-Color)]
+                  border border-[var(--Five-Color)]
                   text-white font-semibold py-3 text-sm transition-all
                   ${disabled || loading ? 'opacity-50 cursor-not-allowed' : ''}
                   flex items-center justify-center gap-2`}

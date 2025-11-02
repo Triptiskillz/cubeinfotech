@@ -105,7 +105,7 @@ export default function Home() {
         }}
       />
       <section className="py-16 px-6 bg-white">
-        <h3 className="text-center mb-6">Ecommerce Web Development Company</h3>
+        <h2 className="text-center mb-6 font-extrabold text-gray-900 "><span className="text-[#1CB82B]">Ecommerce Web Development</span> Company</h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div className="relative w-full">
@@ -151,7 +151,7 @@ export default function Home() {
           </>
         }
         rounded={false}
-        card_bg="card-gradient-bg"
+        card_bg="card-gradient-bg-green"
       />
       <div>
         <Image
@@ -162,13 +162,13 @@ export default function Home() {
       </div>
 
       <section className="py-16 px-6 bg-[#F3FFE9]">
-        <h3 className="text-center mb-6">
-          What are Your Ecommerce Development Needs?
-        </h3>
+        <h2 className="text-center mb-6">
+          What are Your <span className="text-green-600">Ecommerce Development</span> Needs?
+        </h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div>
-            <p className="mb-4">
+            <p className="mb-4 w-[90%] mx-auto">
               From groceries to aeronautical parts, from jewelry to ear
               implants! Ecommerce websites have made them all available online!
               Get online with your business and become a successful
@@ -191,11 +191,11 @@ export default function Home() {
         </div>
       </section>
       <section className="py-16 px-6">
-        <h3 className="text-center mb-6">Tailored Web Design Solutions</h3>
+        <h2 className="text-center mb-6">Tailored<span className="text-green-600"> Web Design</span> Solutions</h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div>
-            <p className="mb-4">
+            <p className="mb-4 w-[80%] mx-auto">
               Every online store has different requirements. Therefore, we
               believe in bringing up unique designs as per the business. We
               start from creating UI / UX for your website’s compatibility in
@@ -216,10 +216,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 px-6 bg-white">
-        <h3 className="text-center mb-6">
-          Maintain Your Store’s Online Presence
-        </h3>
+      <section className="py-16  ">
+        <div className="py-10 w-full bg-[#F3FFE9] h-[110vh] md:h-[30vh] xl:h-[75vh]">
+        <h2 className="text-center mb-6">
+          Maintain Your Store’s <span className="text-green-600">Online Presence</span>
+        </h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div className="relative w-full">
@@ -232,7 +233,7 @@ export default function Home() {
 
           {/* Right Image Area */}
           <div>
-            <p className="mb-2">
+            <p className="mb-2 w-[90%]  text-center md:text-left mx-auto">
               In today’s world, the selling doesn’t stop at just displaying your
               products for your customers. It involves engaging your customers,
               increasing the time spent on your store and making it a convenient
@@ -241,14 +242,15 @@ export default function Home() {
             </p>
           </div>
         </div>
+        </div>
       </section>
 
       <section className="py-16 px-6">
-        <h3 className="text-center mb-6">Ecommerce Website Development</h3>
+        <h2 className="text-center mb-6"><span className="text-green-600">Ecommerce Website</span> Development</h2>
         <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
           {/* Left Content */}
           <div>
-            <p className="mb-4">
+            <p className="mb-4 w-[85%] mx-auto">
               A customer centric website with convenient options to navigate
               through, keeps your customers engaged. You need to ensure that
               your website is not text heavy. Color patterns used also play an
@@ -293,6 +295,7 @@ export default function Home() {
           rounded={false}
           fourCard={true}
           card_bg="bg-white"
+
         />
       </section>
 
