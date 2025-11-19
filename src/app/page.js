@@ -17,7 +17,7 @@ import Image14 from "./images/image 11.png";
 import Image15 from "./images/image 12.png";
 import Image16 from "./images/image 16.png";
 import Image17 from "./images/image 17.png";
-import bannerBg from "./images/banner.jpg";
+import bannerBg from "./images/Web Design Company in Toronto Cube InfoTech.webp";
 
 import service1 from "./images/image 13.png";
 import service2 from "./images/image 13.png";

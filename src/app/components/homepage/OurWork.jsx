@@ -96,7 +96,7 @@ export default function OurWork() {
             src={study.image}
             alt={study.alt}
             height={500}
-            width={500}
+            width={400}
             className="rounded-lg shadow-md hover:shadow-xl transition-shadow duration-300 object-contain"
           />
         </div>

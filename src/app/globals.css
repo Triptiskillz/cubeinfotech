@@ -1,6 +1,12 @@
 
 @import "tailwindcss";
+/* 
 
+ul:: 17px 
+div:: 17px 
+
+
+*/
 :root {
   --Primary-Color: #1E329E;
   --Secondary-Color: #F05023;
@@ -173,7 +179,9 @@ p {
   line-height: 1.6;
 }
 .banner{
-  background: var(--Primary-Color);
+  background: linear-gradient(to bottom, #1E329E 0%, #1E329E 90%, #fff 90%, #fff 100%);
+
+
 }
 
 .navbar_text_size {
